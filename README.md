@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shivanshraj1/Shivanshraj1/25386a688db86dffb929592b64e62c69fc35e478/assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
+<img src="https://raw.githubusercontent.com/Shivanshraj1/Shivanshraj1/99c81619b64ce3bf47ce6d78b6831dc749aab14c/assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
