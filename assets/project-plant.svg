@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="102" viewBox="0 0 800 102">
+<title>PlantSathi</title>
+<style>.motion{animation:draw 5s ease-in-out infinite}.dot{animation:pulse 3s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-40}}@keyframes pulse{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){.motion,.dot{animation:none}}</style>
+<rect x="1" y="1" width="798" height="100" rx="15" fill="#1b342b" stroke="#a9ebba" stroke-opacity=".38"/>
+<rect x="20" y="21" width="60" height="60" rx="12" fill="#101722" fill-opacity=".64"/>
+<g transform="translate(28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 40C8 18 22 8 39 7c1 22-9 33-29 33m0 0 20-23" stroke="#a9ebba" stroke-opacity=".29" stroke-width="2.6"/><path class="motion" d="M7 40C8 18 22 8 39 7c1 22-9 33-29 33m0 0 20-23" stroke="#a9ebba" stroke-width="2.6" stroke-dasharray="13 7"/></g>
+<circle class="dot" cx="766" cy="28" r="4" fill="#a9ebba"/>
+<g font-family="system-ui,sans-serif"><text x="100" y="37" font-size="24" font-weight="700" fill="#f7f2ef">PlantSathi</text><text x="101" y="61" font-size="15" font-weight="600" fill="#a9ebba">Computer vision · Leaf image classification</text><text x="101" y="83" font-size="15" fill="#e8e4e1">Plant disease predictions from a leaf photo</text></g></svg>
