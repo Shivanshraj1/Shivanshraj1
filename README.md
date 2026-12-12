@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Have an idea in mind? Let’s connect. Let’s build." width="800">
+<img src="./assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
@@ -9,7 +9,11 @@
   <a href="mailto:shivansh.rajput.bij@gmail.com"><img src="./assets/contact-email.svg" width="126" height="40" alt="Email Shivansh Rajput"></a>
 </p>
 
-<p><a href="#featured-projects">Projects</a> &nbsp;/&nbsp; <a href="#toolkit">Toolkit</a> &nbsp;/&nbsp; <a href="#internship--hackathons">Internship &amp; hackathons</a></p>
+<p>
+  <a href="#featured-projects"><img src="./assets/nav-projects.svg" width="126" height="40" alt="Projects"></a>
+  <a href="#toolkit"><img src="./assets/nav-toolkit.svg" width="126" height="40" alt="Toolkit"></a>
+  <a href="#internship--hackathons"><img src="./assets/nav-experience.svg" width="220" height="40" alt="Internship &amp; Hackathons"></a>
+</p>
 
 </div>
 
@@ -17,7 +21,7 @@
 
 <img src="./assets/about-signal.svg" width="800" alt="Full-stack development and applied AI/ML">
 
-I’m **Shivansh Rajput**, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakhand University, class of 2028. I like turning ML experiments into web apps people can try, from diagnosing plant diseases with a photo to coordinating NGO work in real time.
+I’m **Shivansh Rajput**, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakhand University, class of 2028. I build web apps that put machine learning to work, from spotting plant disease in a leaf photo to helping NGOs coordinate in real time.
 
 **Open to internships in full-stack development, software engineering, and AI/ML.**
 
@@ -43,10 +47,7 @@ I’m **Shivansh Rajput**, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakh
 
 ## Toolkit
 
-**Languages** · Python, JavaScript, Java, SQL  
-**Full stack** · React, Node.js, Express, MongoDB, REST APIs, Socket.IO  
-**AI & data** · PyTorch, scikit-learn, Pandas, NLP, computer vision  
-**Workflow** · Git, GitHub, Vercel
+<img src="./assets/toolkit-signal.svg" width="800" alt="Languages. Python, JavaScript, Java, SQL. Full-stack development. React, Node.js, Express, MongoDB, REST APIs, Socket.IO. AI &amp; data. PyTorch, scikit-learn, Pandas, NLP, computer vision. Workflow. Git, GitHub, Vercel.">
 
 [Continue to internship and hackathons ↓](#internship--hackathons)
 
@@ -54,7 +55,7 @@ I’m **Shivansh Rajput**, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakh
 
 ## Internship & hackathons
 
-At **Codec Technologies India**, I built three AI tools for résumé review, customer support, and translation.
+<img src="./assets/experience-signal.svg" width="800" alt="Codec Technologies India. Built AI tools for résumé review, customer support, and translation. Hacknovate 7.0. Top 10 of 1,500+ teams with Sahayak-AI. HackHatch · IIIT Delhi. Top 100 of 2,500+ participants with EcomBridge. Oracle certification. Agentic AI Certified Foundations Associate.">
 
 <details>
 <summary><strong>Explore my three Codec Technologies builds</strong></summary>
@@ -64,9 +65,5 @@ At **Codec Technologies India**, I built three AI tools for résumé review, cus
 - [Language Translation Tool](https://github.com/Shivanshraj1/language-translation-tool) · Translates text across languages and supports light, dark, and system themes.
 
 </details>
-
-- **Hacknovate 7.0** · Top 10 out of 1,500+ teams with Sahayak-AI.
-- **HackHatch, IIIT Delhi** · Top 100 out of 2,500+ participants with EcomBridge.
-- **Oracle** · Agentic AI Certified Foundations Associate.
 
 [Explore all repositories](https://github.com/Shivanshraj1?tab=repositories) · [Back to about me ↑](#about-me)
