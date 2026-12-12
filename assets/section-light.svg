@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="16" viewBox="0 0 800 16">
+<defs>
+  <linearGradient id="track"><stop stop-color="#c99169" stop-opacity="0"/><stop offset=".23" stop-color="#c99169" stop-opacity=".7"/><stop offset=".77" stop-color="#77adc4" stop-opacity=".7"/><stop offset="1" stop-color="#77adc4" stop-opacity="0"/></linearGradient>
+  <linearGradient id="glint"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#ffe1ae" stop-opacity=".8"/><stop offset="1" stop-color="#c7edff" stop-opacity="0"/></linearGradient>
+  <style>
+    .glint {animation: pass 9s ease-in-out infinite}
+    @keyframes pass {0%,12% {transform:translateX(-160px);opacity:0} 22%,58% {opacity:.9} 76%,100% {transform:translateX(800px);opacity:0}}
+    @media (prefers-reduced-motion:reduce) {.glint {animation:none;display:none}}
+  </style>
+</defs>
+<path d="M0 8h800" stroke="url(#track)"/>
+<rect class="glint" x="0" y="7" width="150" height="2" rx="1" fill="url(#glint)"/>
+</svg>
