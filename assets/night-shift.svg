@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 108" width="800" height="108" role="img" aria-labelledby="title">
+<title id="title">Desk lamp lighting up the internship project archive</title>
+<defs>
+  <radialGradient id="glow"><stop stop-color="#ffc779" stop-opacity=".8"/><stop offset="1" stop-color="#ffc779" stop-opacity="0"/></radialGradient>
+  <style>
+    .on {animation: light .75s ease-out both}
+    @keyframes light {0% {opacity:0} 30% {opacity:.78} 45% {opacity:.18} 100% {opacity:1}}
+    @media (prefers-reduced-motion: reduce) {.on {animation:none}}
+  </style>
+  <clipPath id="frame"><rect width="800" height="108" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="800" height="108" fill="#101a27"/>
+  <g class="on">
+    <ellipse cx="79" cy="33" rx="154" ry="85" fill="url(#glow)"/>
+    <path d="M55 31H104L162 106H0Z" fill="#ffd297" opacity=".17"/>
+    <path d="M56 31h48" stroke="#ffda9f" stroke-width="3"/>
+    <text x="173" y="63" fill="#ffe1b1" font-size="26" font-family="system-ui,sans-serif" font-weight="650">Codec Technologies · AI internship</text>
+  </g>
+  <path d="M80 0v12M55 30l12-17h25l12 17z" fill="#334957" stroke="#8da3ad"/>
+</g>
+</svg>
