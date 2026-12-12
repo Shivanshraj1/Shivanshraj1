@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="102" viewBox="0 0 800 102">
+<title>EcoTrack</title>
+<style>.motion{animation:draw 5s ease-in-out infinite}.dot{animation:pulse 3s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-40}}@keyframes pulse{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){.motion,.dot{animation:none}}</style>
+<rect x="1" y="1" width="798" height="100" rx="15" fill="#443227" stroke="#ffd39d" stroke-opacity=".38"/>
+<rect x="20" y="21" width="60" height="60" rx="12" fill="#101722" fill-opacity=".64"/>
+<g transform="translate(28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M13 14 24 5l10 10m0 0 2-8m-2 8-8-1m13 10-1 12-14 5m0 0 7 4m-7-4 4-7m-12 6L5 34l2-15m0 0-6 5m6-5 7 5" stroke="#ffd39d" stroke-opacity=".29" stroke-width="2.6"/><path class="motion" d="M13 14 24 5l10 10m0 0 2-8m-2 8-8-1m13 10-1 12-14 5m0 0 7 4m-7-4 4-7m-12 6L5 34l2-15m0 0-6 5m6-5 7 5" stroke="#ffd39d" stroke-width="2.6" stroke-dasharray="13 7"/></g>
+<circle class="dot" cx="766" cy="28" r="4" fill="#ffd39d"/>
+<g font-family="system-ui,sans-serif"><text x="100" y="37" font-size="24" font-weight="700" fill="#f7f2ef">EcoTrack</text><text x="101" y="61" font-size="15" font-weight="600" fill="#ffd39d">Sustainability · Mapping and analytics</text><text x="101" y="83" font-size="15" fill="#e8e4e1">Waste sorting guidance, recycling maps, and insights</text></g></svg>
