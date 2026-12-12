@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="338" viewBox="0 0 800 338" role="img" aria-labelledby="title"><title id="title">Internship, hackathons, and certification</title>
+<style>.trace{animation:draw 5s ease-in-out infinite}.dot{animation:pulse 4s ease-in-out infinite}@keyframes draw{50%{stroke-dashoffset:-40}}@keyframes pulse{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.trace{display:none}.dot{animation:none}}</style>
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="798" height="78" rx="15" fill="#302329" stroke="#ffcc9b" stroke-opacity=".36"/>
+<rect x="16" y="13" width="54" height="54" rx="12" fill="#101722" fill-opacity=".72"/>
+<g transform="translate(23 20)" fill="none" stroke="#ffcc9b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h28v20H6zM14 12V8h12v4M6 21h28" opacity=".4"/><path class="trace" d="M6 12h28v20H6zM14 12V8h12v4M6 21h28" stroke-dasharray="13 7" style="animation-delay:0s"/></g>
+<circle class="dot" cx="771" cy="23" r="3.3" fill="#ffcc9b" style="animation-delay:0s"/>
+<g font-family="system-ui,sans-serif"><text x="87" y="33" fill="#ffcc9b" font-size="23" font-weight="700">Codec Technologies India</text><text x="88" y="59" fill="#e8e6e9" font-size="19">Built AI tools for résumé review, customer support, and translation.</text></g>
+</g>
+<g transform="translate(0 86)">
+<rect x="1" y="1" width="798" height="78" rx="15" fill="#1d2938" stroke="#b9defa" stroke-opacity=".36"/>
+<rect x="16" y="13" width="54" height="54" rx="12" fill="#101722" fill-opacity=".72"/>
+<g transform="translate(23 20)" fill="none" stroke="#b9defa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8h16v11a8 8 0 0 1-16 0zm0 4H6v4a6 6 0 0 0 6 6m16-10h6v4a6 6 0 0 1-6 6m-8 5v6m-7 0h14" opacity=".4"/><path class="trace" d="M12 8h16v11a8 8 0 0 1-16 0zm0 4H6v4a6 6 0 0 0 6 6m16-10h6v4a6 6 0 0 1-6 6m-8 5v6m-7 0h14" stroke-dasharray="13 7" style="animation-delay:0.31s"/></g>
+<circle class="dot" cx="771" cy="23" r="3.3" fill="#b9defa" style="animation-delay:0.42s"/>
+<g font-family="system-ui,sans-serif"><text x="87" y="33" fill="#b9defa" font-size="23" font-weight="700">Hacknovate 7.0</text><text x="88" y="59" fill="#e8e6e9" font-size="19">Top 10 of 1,500+ teams with Sahayak-AI.</text></g>
+</g>
+<g transform="translate(0 172)">
+<rect x="1" y="1" width="798" height="78" rx="15" fill="#1e3032" stroke="#b3e7d5" stroke-opacity=".36"/>
+<rect x="16" y="13" width="54" height="54" rx="12" fill="#101722" fill-opacity=".72"/>
+<g transform="translate(23 20)" fill="none" stroke="#b3e7d5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 28l8-11 6 5 12-12m-8 0h8v8" opacity=".4"/><path class="trace" d="M7 28l8-11 6 5 12-12m-8 0h8v8" stroke-dasharray="13 7" style="animation-delay:0.62s"/></g>
+<circle class="dot" cx="771" cy="23" r="3.3" fill="#b3e7d5" style="animation-delay:0.84s"/>
+<g font-family="system-ui,sans-serif"><text x="87" y="33" fill="#b3e7d5" font-size="23" font-weight="700">HackHatch · IIIT Delhi</text><text x="88" y="59" fill="#e8e6e9" font-size="19">Top 100 of 2,500+ participants with EcomBridge.</text></g>
+</g>
+<g transform="translate(0 258)">
+<rect x="1" y="1" width="798" height="78" rx="15" fill="#29263a" stroke="#d9cef7" stroke-opacity=".36"/>
+<rect x="16" y="13" width="54" height="54" rx="12" fill="#101722" fill-opacity=".72"/>
+<g transform="translate(23 20)" fill="none" stroke="#d9cef7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7l4 4 6 1 1 6 3 4-4 4-1 6-6-1-3 3-4-3-6 1-1-6-4-4 4-4 1-6 6-1zM15 21l3 3 7-7" opacity=".4"/><path class="trace" d="M20 7l4 4 6 1 1 6 3 4-4 4-1 6-6-1-3 3-4-3-6 1-1-6-4-4 4-4 1-6 6-1zM15 21l3 3 7-7" stroke-dasharray="13 7" style="animation-delay:0.9299999999999999s"/></g>
+<circle class="dot" cx="771" cy="23" r="3.3" fill="#d9cef7" style="animation-delay:1.26s"/>
+<g font-family="system-ui,sans-serif"><text x="87" y="33" fill="#d9cef7" font-size="23" font-weight="700">Oracle certification</text><text x="88" y="59" fill="#e8e6e9" font-size="19">Agentic AI Certified Foundations Associate.</text></g>
+</g>
+</svg>
