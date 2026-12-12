@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/workbench.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. A desk lamp lights up as a developer ID card with my GitHub portrait drops into view." width="800">
+<img src="./assets/workbench.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. A hanging lamp lights up as a developer ID card with my portrait drops into view." width="800">
 
 <p>
   <a href="https://www.linkedin.com/in/shivansh-rajput"><strong>LinkedIn</strong></a>
