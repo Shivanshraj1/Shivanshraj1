@@ -7,14 +7,16 @@
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#90b7cc" stroke-opacity=".10"/></pattern>
   <clipPath id="frame"><rect x="1" y="1" width="798" height="408" rx="25"/></clipPath>
   <clipPath id="portrait"><rect x="30" y="41" width="84" height="84" rx="16"/></clipPath>
-  <linearGradient id="warmBeam" gradientUnits="userSpaceOnUse" x1="105" y1="64" x2="211" y2="405">
+  <linearGradient id="warmBeam" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="365">
     <stop stop-color="#ffd7ac" stop-opacity=".46"/><stop offset=".66" stop-color="#efb877" stop-opacity=".17"/><stop offset="1" stop-color="#efb877" stop-opacity="0"/>
   </linearGradient>
-  <linearGradient id="coolBeam" gradientUnits="userSpaceOnUse" x1="714" y1="64" x2="606" y2="390">
+  <linearGradient id="coolBeam" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="350">
     <stop stop-color="#b6ebff" stop-opacity=".45"/><stop offset=".66" stop-color="#8bcce9" stop-opacity=".14"/><stop offset="1" stop-color="#8bcce9" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="coolPool"><stop stop-color="#a4deff" stop-opacity=".25"/><stop offset="1" stop-color="#a4deff" stop-opacity="0"/></radialGradient>
   <filter id="softBeam" x="-25%" y="-20%" width="150%" height="140%"><feGaussianBlur stdDeviation="8"/></filter>
+  <clipPath id="beamOpening"><rect x="-250" y="15" width="500" height="400"/></clipPath>
+  <path id="beamCone" d="M-21 15H21L177 370H-177Z"/>
   <g id="spotFixture">
     <path d="M0-105V-18" stroke="#6c6874" stroke-width="2"/>
     <path d="M-4-19h8v11h-8z" fill="#5a5462"/>
@@ -63,19 +65,19 @@
 <g clip-path="url(#frame)">
 <rect width="800" height="410" fill="url(#room)"/>
 <rect width="800" height="410" fill="url(#grid)"/>
-<g class="left-beam">
-  <ellipse cx="157" cy="242" rx="223" ry="174" fill="url(#halo)"/>
-  <path d="M86 58L124 71L385 407H8Z" fill="url(#warmBeam)" filter="url(#softBeam)"/>
+<g transform="translate(100 50) rotate(-20)" color="#ffd7ac">
+  <g class="left-beam" clip-path="url(#beamOpening)">
+    <ellipse cy="194" rx="202" ry="164" fill="url(#halo)"/>
+    <use xlink:href="#beamCone" fill="url(#warmBeam)" filter="url(#softBeam)"/>
+  </g>
+  <use class="fixture" xlink:href="#spotFixture"/>
 </g>
-<g class="right-beam">
-  <ellipse cx="635" cy="218" rx="177" ry="163" fill="url(#coolPool)"/>
-  <path d="M695 71L733 58L797 388H441Z" fill="url(#coolBeam)" filter="url(#softBeam)"/>
-</g>
-<g transform="translate(100 50)">
-  <g class="fixture"><use xlink:href="#spotFixture" transform="rotate(-20)" color="#ffd7ac"/></g>
-</g>
-<g transform="translate(719 50)">
-  <g class="fixture right-fixture"><use xlink:href="#spotFixture" transform="rotate(21)" color="#b6ebff"/></g>
+<g transform="translate(719 50) rotate(21)" color="#b6ebff">
+  <g class="right-beam" clip-path="url(#beamOpening)">
+    <ellipse cy="181" rx="160" ry="151" fill="url(#coolPool)"/>
+    <use xlink:href="#beamCone" fill="url(#coolBeam)" filter="url(#softBeam)"/>
+  </g>
+  <use class="fixture right-fixture" xlink:href="#spotFixture"/>
 </g>
 <path d="M46 107h86M668 107h86" stroke="#8c6457" stroke-opacity=".6"/>
 <g font-family="ui-monospace,Consolas,monospace">
