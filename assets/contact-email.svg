@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="40" viewBox="0 0 126 40" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<style>
+.icon { animation: sway 2.2s ease-in-out 0.60s 2; transform-origin: 12px 12px; }
+@keyframes sway { 0%,100% { transform: none } 28% { transform: translateY(-2px) rotate(-9deg) } 65% { transform: rotate(7deg) } }
+@media (prefers-reduced-motion: reduce) { .icon { animation: none } }
+</style>
+<rect x=".5" y=".5" width="125" height="39" rx="12" fill="#473127" stroke="#ffdaa7" stroke-opacity=".47"/>
+<g transform="translate(11 8)"><path class="icon" d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v1.6l9 5.95 9-5.95V6l-9 5.95L3 6Z" fill="#ffdaa7" fill-rule="evenodd"/></g>
+<text x="43" y="25" fill="#ffdaa7" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Email</text>
+</svg>
