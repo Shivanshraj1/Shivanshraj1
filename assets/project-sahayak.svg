@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="102" viewBox="0 0 800 102">
+<title>Sahayak-AI</title>
+<style>.motion{animation:draw 5s ease-in-out infinite}.dot{animation:pulse 3s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-40}}@keyframes pulse{50%{opacity:.36}}@media(prefers-reduced-motion:reduce){.motion,.dot{animation:none}}</style>
+<rect x="1" y="1" width="798" height="100" rx="15" fill="#1c3345" stroke="#a9e3ff" stroke-opacity=".38"/>
+<rect x="20" y="21" width="60" height="60" rx="12" fill="#101722" fill-opacity=".64"/>
+<g transform="translate(28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8l31 12-24 20L7 8m31 12L14 40" stroke="#a9e3ff" stroke-opacity=".29" stroke-width="2.6"/><path class="motion" d="M7 8l31 12-24 20L7 8m31 12L14 40" stroke="#a9e3ff" stroke-width="2.6" stroke-dasharray="13 7"/></g>
+<circle class="dot" cx="766" cy="28" r="4" fill="#a9e3ff"/>
+<g font-family="system-ui,sans-serif"><text x="100" y="37" font-size="24" font-weight="700" fill="#f7f2ef">Sahayak-AI</text><text x="101" y="61" font-size="15" font-weight="600" fill="#a9e3ff">Full stack · Socket.IO</text><text x="101" y="83" font-size="15" fill="#e8e4e1">Real-time NGO coordination and location matching</text></g></svg>
