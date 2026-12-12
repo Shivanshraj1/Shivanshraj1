@@ -3,9 +3,10 @@
 <img src="./assets/workbench.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. A hanging lamp lights up as a developer ID card with my portrait drops into view." width="800">
 
 <p>
-  <a href="https://www.linkedin.com/in/shivansh-rajput"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://t.me/shivanshraj1"><strong>Telegram</strong></a>
+  <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/shivansh-rajput"><img src="./assets/contact-linkedin.svg" width="126" height="40" alt="LinkedIn"></a>
+  <a href="https://t.me/shivanshraj1"><img src="./assets/contact-telegram.svg" width="126" height="40" alt="Telegram"></a>
+  <a href="mailto:shivansh.rajput.bij@gmail.com"><img src="./assets/contact-email.svg" width="126" height="40" alt="Email Shivansh Rajput"></a>
 </p>
 
 <p><a href="#featured-projects">Projects</a> &nbsp;/&nbsp; <a href="#toolkit">Toolkit</a> &nbsp;/&nbsp; <a href="#internship--hackathons">Internship &amp; hackathons</a></p>
@@ -26,12 +27,16 @@ I’m open to **full-stack, software engineering, and AI/ML internships**.
 | **Sahayak-AI** | An NGO coordination platform with location-based matching and real-time Socket.IO updates. | [Code](https://github.com/Shivanshraj1/Sahayak-AI) · [Demo](https://sahayak-ai-mocha.vercel.app/) |
 | **EcoTrack** | A waste-sorting app with rule-based classification, recycling maps, and waste analytics. | [Code](https://github.com/Shivanshraj1/Ecotrack) · [Demo](https://ecotrack-two.vercel.app/) |
 
+[Continue to my toolkit ↓](#toolkit)
+
 ## Toolkit
 
 **Languages** · Python, JavaScript, Java, SQL  
 **Full stack** · React, Node.js, Express, MongoDB, REST APIs, Socket.IO  
 **AI & data** · PyTorch, scikit-learn, Pandas, NLP, computer vision  
 **Workflow** · Git, GitHub, Vercel
+
+[Continue to internship and hackathons ↓](#internship--hackathons)
 
 ## Internship & hackathons
 
@@ -52,4 +57,4 @@ At **Codec Technologies India**, I built three AI tools for résumé review, cus
 - **HackHatch, IIIT Delhi** · Top 100 out of 2,500+ participants with EcomBridge.
 - **Oracle** · Agentic AI Certified Foundations Associate.
 
-[Explore all repositories](https://github.com/Shivanshraj1?tab=repositories)
+[Explore all repositories](https://github.com/Shivanshraj1?tab=repositories) · [Back to about me ↑](#about-me)
