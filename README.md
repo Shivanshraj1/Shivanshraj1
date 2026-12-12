@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/spotlight-portrait.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Two spotlights descend and illuminate my name and portrait." width="800">
+<img src="./assets/spotlight-original.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Two spotlights descend and illuminate my name and portrait." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
