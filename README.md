@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shivanshraj1/Shivanshraj1/22b186f863dcb92316126ef399ab1d6d4e13ccce/assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
+<img src="https://raw.githubusercontent.com/Shivanshraj1/Shivanshraj1/25386a688db86dffb929592b64e62c69fc35e478/assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
 
 <p>
-  <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
+  <a href="https://github.com/Shivanshraj1"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/shivansh-rajput"><img src="./assets/contact-linkedin.svg" width="126" height="40" alt="LinkedIn"></a>
   <a href="https://t.me/shivanshraj1"><img src="./assets/contact-telegram.svg" width="126" height="40" alt="Telegram"></a>
   <a href="mailto:shivansh.rajput.bij@gmail.com"><img src="./assets/contact-email.svg" width="126" height="40" alt="Email Shivansh Rajput"></a>
