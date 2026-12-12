@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="40" viewBox="0 0 126 40" role="img" aria-labelledby="title">
+<title id="title">LinkedIn</title>
+<style>
+.icon { animation: sway 2.2s ease-in-out 0.20s 2; transform-origin: 12px 12px; }
+@keyframes sway { 0%,100% { transform: none } 28% { transform: translateY(-2px) rotate(-9deg) } 65% { transform: rotate(7deg) } }
+@media (prefers-reduced-motion: reduce) { .icon { animation: none } }
+</style>
+<rect x=".5" y=".5" width="125" height="39" rx="12" fill="#233751" stroke="#a9dbff" stroke-opacity=".47"/>
+<g transform="translate(11 8)"><path class="icon" d="M3 3h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm4 6a1.45 1.45 0 1 0 0-2.9A1.45 1.45 0 0 0 7 9Zm-1.25 1.5v7.8h2.5v-7.8Zm4.3 0v7.8h2.5v-4.2c0-1 .35-1.68 1.38-1.68 1 0 1.2.76 1.2 1.68v4.2h2.53v-4.66c0-2.13-.61-3.38-2.65-3.38-1.22 0-2 .58-2.5 1.21v-.96Z" fill="#a9dbff" fill-rule="evenodd"/></g>
+<text x="43" y="25" fill="#a9dbff" font-family="system-ui,sans-serif" font-size="13" font-weight="700">LinkedIn</text>
+</svg>
