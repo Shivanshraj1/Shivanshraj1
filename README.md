@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
+<img src="https://raw.githubusercontent.com/Shivanshraj1/Shivanshraj1/22b186f863dcb92316126ef399ab1d6d4e13ccce/assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Building tools people can use. Open to working together." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
