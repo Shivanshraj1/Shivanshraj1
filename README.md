@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/workbench.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. A hanging lamp lights up as a developer ID card with my portrait drops into view." width="800">
+<img src="./assets/spotlight-stage.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Two spotlights descend and illuminate my name and portrait." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
@@ -19,6 +19,10 @@ I’m Shivansh Rajput, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakhand 
 
 I’m open to **full-stack, software engineering, and AI/ML internships**.
 
+[Continue to featured projects ↓](#featured-projects)
+
+<p align="center"><img src="./assets/section-light.svg" width="800" height="16" alt=""></p>
+
 ## Featured projects
 
 | Project | What I built | Try it |
@@ -29,6 +33,8 @@ I’m open to **full-stack, software engineering, and AI/ML internships**.
 
 [Continue to my toolkit ↓](#toolkit)
 
+<p align="center"><img src="./assets/section-light.svg" width="800" height="16" alt=""></p>
+
 ## Toolkit
 
 **Languages** · Python, JavaScript, Java, SQL  
@@ -38,14 +44,14 @@ I’m open to **full-stack, software engineering, and AI/ML internships**.
 
 [Continue to internship and hackathons ↓](#internship--hackathons)
 
+<p align="center"><img src="./assets/section-light.svg" width="800" height="16" alt=""></p>
+
 ## Internship & hackathons
 
 At **Codec Technologies India**, I built three AI tools for résumé review, customer support, and translation.
 
 <details>
-<summary><strong>Switch on the desk lamp to reveal the three builds</strong></summary>
-
-<p><img src="./assets/night-shift.svg" width="800" alt="A desk lamp lights up the Codec Technologies AI internship projects"></p>
+<summary><strong>Explore my three Codec Technologies builds</strong></summary>
 
 - [AI Resume Analyzer](https://github.com/Shivanshraj1/ai-resume-analyzer) · Generates structured feedback from a résumé.
 - [E-commerce FAQ Chatbot](https://github.com/Shivanshraj1/ecommerce-faq-chatbot) · Answers common customer support questions.
