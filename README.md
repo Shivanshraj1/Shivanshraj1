@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/spotlight-id-motion.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Have an idea in mind? Let’s connect. Let’s build." width="800">
+<img src="./assets/spotlight-projects.svg" alt="Shivansh Rajput, full-stack developer and AI/ML engineer. Have an idea in mind? Let’s connect. Let’s build." width="800">
 
 <p>
   <a href="https://github.com/Shivanshraj1?tab=repositories"><img src="./assets/contact-github.svg" width="126" height="40" alt="GitHub"></a>
@@ -15,21 +15,27 @@
 
 ## About me
 
-I’m Shivansh Rajput, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakhand University, class of 2028. I build full-stack apps and like taking ML ideas far enough that someone can actually try them. My projects range from a plant leaf classifier to a real-time platform for NGO coordination.
+<img src="./assets/about-signal.svg" width="800" alt="Full-stack development and applied AI/ML">
 
-I’m open to **full-stack, software engineering, and AI/ML internships**.
+I’m **Shivansh Rajput**, a B.Tech CSE (AI & ML) student at Dev Bhoomi Uttarakhand University, class of 2028. I like turning ML experiments into web apps people can try, from diagnosing plant diseases with a photo to coordinating NGO work in real time.
 
-[Continue to featured projects ↓](#featured-projects)
+**Open to internships in full-stack development, software engineering, and AI/ML.**
 
-<p align="center"><img src="./assets/section-light.svg" width="800" height="16" alt=""></p>
+[See what I’ve built ↓](#featured-projects)
 
 ## Featured projects
 
-| Project | What I built | Try it |
-| --- | --- | --- |
-| **PlantSathi** | A computer vision prototype that predicts plant diseases from leaf photos. | [Code](https://github.com/Shivanshraj1/PlantSathi) · [Demo](https://shivansh11-plantsathi.hf.space/) |
-| **Sahayak-AI** | An NGO coordination platform with location-based matching and real-time Socket.IO updates. | [Code](https://github.com/Shivanshraj1/Sahayak-AI) · [Demo](https://sahayak-ai-mocha.vercel.app/) |
-| **EcoTrack** | A waste-sorting app with rule-based classification, recycling maps, and waste analytics. | [Code](https://github.com/Shivanshraj1/Ecotrack) · [Demo](https://ecotrack-two.vercel.app/) |
+[![PlantSathi · Plant disease predictions from a leaf photo](./assets/project-plant.svg)](https://github.com/Shivanshraj1/PlantSathi)
+
+[Source code](https://github.com/Shivanshraj1/PlantSathi) · [Try PlantSathi](https://shivansh11-plantsathi.hf.space/)
+
+[![Sahayak-AI · Real-time NGO coordination and location matching](./assets/project-sahayak.svg)](https://github.com/Shivanshraj1/Sahayak-AI)
+
+[Source code](https://github.com/Shivanshraj1/Sahayak-AI) · [Try Sahayak-AI](https://sahayak-ai-mocha.vercel.app/)
+
+[![EcoTrack · Waste sorting guidance, recycling maps, and insights](./assets/project-eco.svg)](https://github.com/Shivanshraj1/Ecotrack)
+
+[Source code](https://github.com/Shivanshraj1/Ecotrack) · [Try EcoTrack](https://ecotrack-two.vercel.app/)
 
 [Continue to my toolkit ↓](#toolkit)
 
